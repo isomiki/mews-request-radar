@@ -1,0 +1,12 @@
+# Backend secrets
+backend_express/.env
+backend_express/google-services.json
+backend_express/firebase-service-account*.json
+backend_express/serviceAccountKey.json
+
+# Backend build artifacts
+backend_express/dist/
+backend_express/node_modules/
+
+# OS
+.DS_Store
